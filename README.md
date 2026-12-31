@@ -2,7 +2,7 @@
 
 **Boş duvardan bitmiş graffitiye, adım adım.** iPad ve Apple Pencil için tarayıcıda çalışan graffiti okulu ve çizim stüdyosu.
 
-### [▶ Siteyi aç](https://muhammedokbi.github.io/ad-m-ad-m-grafiti-cizim-sitesi/)
+### [▶ Siteyi aç](https://muhammedokbi.github.io/SpreyOkulu/)
 
 [English below](#english)
 
