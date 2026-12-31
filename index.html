@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Sprey Okulu</title>
+<meta name="claude:search" content="Graffiti öğreten çizim stüdyosu. Her açılışta yeni duvarlar üretir: tag, throw-up, sokak, semi-wild ve wildstyle harfler, karakterler ve dev duvarlar; hepsi adım adım kılavuzla çizilir. Serbest modda sprey uçları, bütün renkler, katmanlar ve maskeler var. iPad ve Apple Pencil için yapıldı. Graffiti dersi, sprey boya simülatörü, çizim uygulaması.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Her açılışta yeni duvarlar, adım adım graffiti dersleri ve serbest sprey stüdyosu. iPad ve Apple Pencil için.">
+<meta name="theme-color" content="#ffd21f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Sprey Okulu">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="ikon-180.png">
+<link rel="icon" type="image/png" href="ikon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Figtree:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="M14.5 5 7.5 12l7 7"/></symbol>
+<symbol id="i-undo" viewBox="0 0 24 24"><path d="M8 5 4 9l4 4M4 9h10a5 5 0 0 1 0 10h-3"/></symbol>
+<symbol id="i-redo" viewBox="0 0 24 24"><path d="m16 5 4 4-4 4M20 9H10a5 5 0 0 0 0 10h3"/></symbol>
+<symbol id="i-fit" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.500 12 21.500 12 18 18.500 12 18.500 2.500 12 2.500 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-mask" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2" stroke-dasharray="3 3"/><circle cx="12" cy="12" r="4.500" fill="currentColor"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 4 9 5-9 5-9-5 9-5ZM3.500 14l8.500 4.700 8.500-4.700"/></symbol>
+<symbol id="i-wall" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 9.700h18M3 14.300h18M9 5v4.700M15 9.700v4.600M9 14.300V19"/></symbol>
+<symbol id="i-gear" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></symbol>
+<symbol id="i-save" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4-4m4 4 4-4M4 19.500h16"/></symbol>
+<symbol id="i-panel" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM14.500 5v14"/></symbol>
+<symbol id="i-bucket" viewBox="0 0 24 24"><path d="m11 4 8 8-7 7a2 2 0 0 1-3 0l-5-5a2 2 0 0 1 0-3l7-7ZM4 12.500h14M21 15.500s1.500 2 1.500 3.200a1.500 1.500 0 0 1-3 0c0-1.200 1.500-3.200 1.500-3.200Z"/></symbol>
+<symbol id="i-pick" viewBox="0 0 24 24"><path d="m13.500 7.500 3 3M12 6l6 6M5 19l.8-3.300 7.700-7.700 2.500 2.500-7.700 7.700L5 19ZM15 7l2-2a2 2 0 0 1 3 3l-2 2"/></symbol>
+<symbol id="i-stencil" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m12 7 1.500 3.300 3.500.4-2.600 2.400.7 3.500L12 14.900l-3.100 1.700.7-3.500L7 10.700l3.500-.4L12 7Z"/></symbol>
+<symbol id="i-text" viewBox="0 0 24 24"><path d="M5 7V5h14v2M12 5v14M9 19h6"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.500v13l10.500-6.500L8 5.500Z" fill="currentColor"/></symbol>
+<symbol id="i-dice" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8.500 8.500h.01M15.500 15.500h.01M12 12h.01M15.500 8.500h.01M8.500 15.500h.01" stroke-width="3"/></symbol>
+</defs></svg>
+
+<main id="home">
+  <section class="hero">
+    <canvas id="heroC" width="1600" height="1000" role="img" aria-label="Bu açılışın duvarı"></canvas>
+    <header>
+      <p class="logo">Sprey Okulu</p>
+      <nav aria-label="Bölümler"><a href="#seviyeler">Seviyeler</a><a href="#kelime">Özel kelime</a><a href="#harfler">Harfler</a><a href="#teknik">Teknik</a></nav>
+      <claude-share></claude-share>
+    </header>
+    <div class="heroBar">
+      <h1 id="heroT">Bugünün duvarı</h1>
+      <p id="heroS"></p>
+      <div class="row"><button class="btn main" id="heroGo">Adım adım çiz</button><button class="btn" id="heroFree">Serbest duvar</button><button class="btn ghost" id="heroPlay"><svg><use href="#i-play"/></svg>Yapılışını izle</button></div>
+    </div>
+  </section>
+
+  <section class="band black" id="defter" hidden><h2>Defterim</h2><p class="lead">Çizimler bu cihazda kendiliğinden saklanır. Kaldığı yerden devam eder.</p><div class="strip" id="works"></div></section>
+
+  <section class="band" id="seviyeler">
+    <div class="head"><h2>Beş seviye, her açılışta yeni duvarlar</h2><button class="btn dark" id="again"><svg><use href="#i-dice"/></svg>Duvarları yenile</button></div>
+    <div id="levels"></div>
+  </section>
+
+  <section class="band white" id="kelime">
+    <h2>Özel kelime</h2>
+    <div class="maker">
+      <form id="mkForm" autocomplete="off">
+        <label for="mkWord">Kelime ya da lakap</label>
+        <input id="mkWord" name="kelime" maxlength="8" value="KRAL" spellcheck="false" autocapitalize="characters" placeholder="ör. ROTA…">
+        <p class="hint" id="mkHint">En çok 8 harf. Türkçe harfler ve rakamlar olur.</p>
+        <fieldset><legend>Seviye</legend><div class="seg" id="mkStyle"></div></fieldset>
+        <div class="row"><button class="btn main" type="submit">Bu duvarı çiz</button><button class="btn" type="button" id="mkDice"><svg><use href="#i-dice"/></svg>Başka hâli</button></div>
+      </form>
+      <canvas id="mkC" width="1120" height="700" role="img" aria-label="Kelimenin graffiti hâli"></canvas>
+    </div>
+  </section>
+
+  <section class="band black" id="harfler">
+    <div class="head"><h2>Harf harf çalış</h2><div class="seg" id="abStyle"></div></div>
+    <p class="lead">Bir harfe dokun, o harfin duvarı açılır. Beş stilde de aynı harfi çizmek eli en hızlı geliştiren iş.</p>
+    <div id="abc"></div>
+  </section>
+
+  <section class="band" id="teknik"><h2>Teknik antrenmanı</h2><p class="lead">Temiz çizgi, daire, geçiş ve hacim. Her biri birkaç dakikalık, isabet ölçülür.</p><div class="grid" id="drills"></div></section>
+
+  <footer class="band black"><p class="logo">Sprey Okulu</p><p>iPad’de tam ekran için: Safari’de Paylaş, sonra “Ana Ekrana Ekle”. Yalnız izinli duvarlarda ve kâğıtta gerçek boya; gerisi burada.</p></footer>
+</main>
+
+<section id="studio" hidden aria-label="Çizim stüdyosu">
+  <div id="stage"><canvas id="cMain"></canvas><canvas id="cOver" aria-label="Çizim duvarı"></canvas><div id="ring" aria-hidden="true"></div></div>
+  <header id="bar">
+    <button class="ic" id="bBack" aria-label="Duvarlara dön"><svg><use href="#i-back"/></svg></button>
+    <div class="ttl"><b id="sTitle"></b><span id="sSub"></span></div>
+    <button class="ic" id="bUndo" aria-label="Geri al" disabled><svg><use href="#i-undo"/></svg></button>
+    <button class="ic" id="bRedo" aria-label="Yinele" disabled><svg><use href="#i-redo"/></svg></button>
+    <i></i>
+    <button class="ic" id="bFit" aria-label="Duvarı sığdır"><svg><use href="#i-fit"/></svg></button>
+    <button class="ic" id="bGuide" aria-pressed="true" aria-label="Kılavuz çizgileri"><svg><use href="#i-eye"/></svg></button>
+    <button class="ic wide" id="bMask" aria-label="Maske"><svg><use href="#i-mask"/></svg><span id="maskT">Kapalı</span></button>
+    <button class="ic" id="bText" aria-label="Kılavuz yazı ekle"><svg><use href="#i-text"/></svg></button>
+    <button class="ic" id="bLayers" aria-label="Katmanlar"><svg><use href="#i-layers"/></svg></button>
+    <button class="ic" id="bWall" aria-label="Duvar yüzeyi"><svg><use href="#i-wall"/></svg></button>
+    <button class="ic" id="bSet" aria-label="Kalem ve ayarlar"><svg><use href="#i-gear"/></svg></button>
+    <button class="ic" id="bSave" aria-label="Resim olarak kaydet"><svg><use href="#i-save"/></svg></button>
+    <button class="ic" id="bPanel" aria-pressed="true" aria-label="Ders paneli"><svg><use href="#i-panel"/></svg></button>
+  </header>
+  <nav id="rail" aria-label="Sprey uçları"></nav>
+  <div id="dock">
+    <button id="cur" aria-label="Bütün renkler"><span></span></button>
+    <div id="cans" role="group" aria-label="Kutular"></div>
+    <div class="sl"><label for="rSize">Boy <output id="oSize"></output></label><input type="range" id="rSize" min="0" max="100"></div>
+    <div class="sl"><label for="rFlow">Akış <output id="oFlow"></output></label><input type="range" id="rFlow" min="5" max="100" value="100"></div>
+  </div>
+  <aside id="lesson" aria-label="Ders">
+    <div id="dots"></div>
+    <div class="scroll">
+      <div class="pv"><canvas id="pv" width="640" height="400" role="img" aria-label="Adım sonunda duvar"></canvas><button id="pvT" aria-pressed="false">Bitmiş hâli</button></div>
+      <h2 id="lT"></h2><p id="lX"></p>
+      <div id="parts"></div>
+      <div class="row"><button class="btn sm" id="bDemo"><svg><use href="#i-play"/></svg>Göster</button><button class="btn sm" id="bZoom">Yakınlaş</button><button class="btn sm" id="bAuto">Bu adımı boya</button></div>
+      <ul id="tips"></ul><p id="err"></p>
+    </div>
+    <div class="nx"><button class="btn" id="bPrev">Geri</button><button class="btn main" id="bNext">Sonraki adım</button></div>
+  </aside>
+  <aside id="pop" hidden></aside>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="done" hidden role="dialog" aria-modal="true" aria-labelledby="dT"><div class="card"><canvas id="dC" width="1120" height="700"></canvas><h2 id="dT">Duvar bitti</h2><p id="dX"></p><div class="row"><button class="btn main" id="dSave">Resmi kaydet</button><button class="btn" id="dFree">Üstünde serbest devam</button><button class="btn" id="dHome">Yeni duvar seç</button></div></div></div>
+</section>
+
+<script src="js/clipper.js"></script>
+<script src="js/geo.js"></script>
+<script src="js/letters.js"></script>
+<script src="js/street.js"></script>
+<script src="js/chars.js"></script>
+<script src="js/piece.js"></script>
+<script src="js/drills.js"></script>
+<script src="js/walls.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/store.js"></script>
+<script src="js/studio.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
